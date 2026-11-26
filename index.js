@@ -1,4 +1,4 @@
-const urlBackend = "http://localhost:3000"
+const urlBackend = "https://musicasbackend-alpha.vercel.app"
 
 const listaMusicas = document.getElementById("listaMusicas")
 
@@ -25,7 +25,7 @@ async function buscarMusicas() {
 buscarMusicas()
 
 async function apagarMusica(id) {
-    
+
     const confirmou = confirm("Tem certeza que quer apagar essa música?")
 
     if (!confirmou) {
